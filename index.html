@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#F7F1E6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+    <title>حياتي</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon-192.png">
+    <style>
+        html, body { margin: 0; height: 100%; overflow: hidden; background: #F7F1E6; color: #2A2733; font-family: system-ui, sans-serif; }
+        @media (prefers-color-scheme: dark) { html, body { background: #101216; color: #F3F4F6; } }
+        #loading { position: fixed; inset: 0; display: grid; place-content: center; text-align: center; gap: 8px; }
+        #loading b { font-size: 32px; }
+    </style>
+    <script src="boot.js" defer></script>
+</head>
+<body><div id="loading"><b>حياتي</b><span id="loading-text">نفتح بياناتك…</span></div></body>
+</html>
