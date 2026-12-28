@@ -23,6 +23,10 @@ function adapt(sql) {
   return `CREATE TABLE IF NOT EXISTS ${m[1]} (${columns.join(", ")})`;
 }
 
+// بعد كل ترقية Room يفحص خيارات FTS من sqlite_master، والجدول العادي ما بيه، فنرجعها مثل ما هي بـ SearchIndexEntity.
+const describe = (value) =>
+  typeof value === "string" && value.startsWith("CREATE TABLE `search_index`") ? value.replace(/\)\s*$/, ", tokenize=unicode61)") : value;
+
 const commands = {
   async open({ fileName }) {
     poolPromise ??= pool();
@@ -36,11 +40,11 @@ const commands = {
     const db = dbs.get(databaseId);
     const statement = db.prepare(adapt(sql));
     const id = next++;
-    statements.set(id, { statement, databaseId });
+    statements.set(id, { statement, databaseId, schema: /\bsqlite_master\b/i.test(sql) });
     return { statementId: id, parameterCount: statement.parameterCount, columnNames: statement.columnCount ? statement.getColumnNames([]) : [] };
   },
   step({ statementId, bindings }) {
-    const { statement } = statements.get(statementId);
+    const { statement, schema } = statements.get(statementId);
     statement.reset(true);
     for (let i = 0; i < bindings.length; i++) {
       const value = bindings[i];
@@ -54,7 +58,7 @@ const commands = {
       while (statement.step()) {
         const row = statement.get([]).map((v) => (typeof v === "bigint" ? Number(v) : v));
         if (!rows.length) columnTypes = row.map((_, i) => sqlite.capi.sqlite3_column_type(statement.pointer, i));
-        rows.push(row);
+        rows.push(schema ? row.map(describe) : row);
       }
     } finally {
       statement.reset();
