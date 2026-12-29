@@ -135,6 +135,9 @@ string|finished_on|2K7ZhNi12KrZhw==
 string|first_sync_hint|2KPZiNmEINmF2LHYqSDYqtin2K7YsCDYtNmI2YrYqdiMINmI2KjYudiv2YfYpyDYqNizINin2YTYrNiv2YrYry4=
 string|first_sync|2YbYrNmK2Kgg2KjZitin2YbYp9iq2YPigKY=
 string|focus_minutes|2K/Zgtin2KbZgiDYp9mE2KrYsdmD2YrYsg==
+string|freq_any_days_hint|2KPZiiDYo9mK2KfZhSDYqti52KzYqNmDINmF2YYg2KfZhNiz2KjYqiDZhNmE2KzZhdi52KkuINin2YTZh9iv2YEg2YfZiCDZh9iv2YEg2KfZhNmK2YjZhSDYp9mE2YjYp9it2K8u
+string|freq_any_days_n|JTEkcyDYqNin2YTYo9iz2KjZiNi5
+string|freq_any_days|2KPZitin2YUg2KjYp9mE2KPYs9io2YjYuQ==
 string|freq_daily|2YrZiNmF2YrYp9mL
 string|freq_days|2KPZitin2YUg2YXYrdiv2K/YqQ==
 string|freq_monthly|2LTZh9ix2YrYp9mL
@@ -334,6 +337,7 @@ string|observations|2YXZhNin2K3YuNin2Ko=
 string|odometer|2KfZhNi52K/Yp9iv
 string|of_minutes|JTEkcy8lMiRzINiv
 string|of_ten|2YXZhiAxMA==
+string|one_day|2YrZiNmF
 string|open_date|2KrZhtmB2KrYrSDZitmI2YU=
 string|open_file|2KfZgdiq2K0=
 string|open_page|2KfZgdiq2K0g2KfZhNi12YHYrdip
@@ -350,6 +354,7 @@ string|pages_n|JTEkcyDYtdmB2K3YqQ==
 string|pages_read|2LXZgdit2KfYqg==
 string|paid_done|wqslMSRzwrsg2KfZhtiz2KzZhNiq
 string|password|2YPZhNmF2Kkg2KfZhNiz2LE=
+string|paste_hint|2KPZiCDYp9mE2LXZgtmH2Kcg2KjZgCBDdHJsK1Y=
 string|pay|2KfYr9mB2Lk=
 string|pick_page|2KfYrtiq2KfYsSDYtdmB2K3YqdiMINij2Ygg2LPZiNmKINmI2K3Yr9ipINis2K/Zitiv2Kku
 string|place|2KfZhNmF2YPYp9mG
@@ -418,6 +423,13 @@ string|reset_full_text|2KfZhNiq2YTZgdmI2YYg2KrYtdmB2ZHYsSDYqNin2YTZg9in2YXZhC4g2
 string|reset_records_text|2KfZhtit2LDZgdiqINin2YTYs9is2YTYp9iqINin2YTZitmI2YXZitipINio2KfZhNiq2YTZgdmI2YY6INin2YTYudin2K/Yp9iqINmI2KfZhNit2LHZg9in2Kog2YjYp9mE2KrYsdmD2YrYsiDZiNin2YTZhdmH2KfZhSDYp9mE2YXZhtis2LLYqSDZiNin2YTYtdit2KkuINil2LDYpyDZiNin2YHZgtiq2Iwg2KrZhtit2LDZgSDZhdmGINmH2LDYpyDYp9mE2YTYp9io2KrZiNioINmH2YUuINmE2K3YryDZhdinINiq2YjYp9mB2YLYjCDYp9mE2YXYstin2YXZhtipINmI2Kfar9mB2Kku
 string|reset_title|2KXYudin2K/YqSDYttio2Lcg2YXZhiDYp9mE2KrZhNmB2YjZhg==
 string|reset_when|2LXYp9ix2KogJTEkcw==
+string|rest_count|2LnZhtiv2YMgJTEkcyDZhdmGICUyJHPYjCDZiNmD2YQg2KjYt9in2YLYqSDYqtix2YrZkditINmK2YjZhSDZg9in2YXZhCDZiNiz2YTYp9iz2YTZgyDYqtio2YLZiQ==
+string|rest_none|2KfZhNiq2LLZhSDYqNmD2YQg2LnYp9iv2KfYqtmDINij2LPYqNmI2Lkg2YPYp9mF2YQg2YXZhiDYp9mE2LPYqNiqINmE2YTYrNmF2LnYqSDZiNiq2KfYrtiwINio2LfYp9mC2Kk=
+string|rest_on_today|2KfZhNmK2YjZhSDYsdin2K3YqQ==
+string|rest_on_yesterday|2KfZhNio2KfYsdit2Kkg2KzYp9mG2Kog2LHYp9it2Kk=
+string|rest_title|2KjYt9in2YLYp9iqINin2YTYsdin2K3YqQ==
+string|rest_use_today|2LHZitmR2K3ZhtmKINin2YTZitmI2YU=
+string|rest_use_yesterday|2YTZhNio2KfYsdit2Kk=
 string|review_books|2YPZhdmE2Ko6ICUxJHM=
 string|review_empty|2YXYpyDZg9mIINi02Yog2YXYs9is2YQg2KjZh9in2Yog2KfZhNmB2KrYsdipLg==
 string|review_keep|2KPYs9iq2YXYsSDYudmE2YrZhw==
@@ -427,6 +439,10 @@ string|review_start|2KPYqNiv2YrZhw==
 string|review_stop|2KPZiNqv2YHZhw==
 string|review_trips|2LPYp9mB2LHYqjogJTEkcw==
 string|safe_today|2KrZg9iv2LEg2KrYtdix2YEg2KfZhNmK2YjZhQ==
+string|same_body|wqslMSRzwrsg2YjCqyUyJHPCuyDYo9iz2YXYp9ihINmF2KrYtNin2KjZh9ipLiDYp9mE2K/ZhdisINmK2KzZhdi5INij2LnZhdin2YTZh9mFINio2KfYs9mFIMKrJTIkc8K72Iwg2YjZhNinINmB2YrZhNmFINmK2YbYrdiw2YEu
+string|same_merge|2YbYudmF2Iwg2KfYr9mF2KzZh9mF
+string|same_reject|2YTYp9iMINi02K7YtdmK2YY=
+string|same_title|2YbZgdizINin2YTYtNiu2LXYnw==
 string|save_copy|2KfYrdmB2Lgg2YbYs9iu2Kk=
 string|saved|2YXYrdmB2YjYuNip
 string|save|2KfYrdmB2Lg=
@@ -449,6 +465,7 @@ string|size_kb|JTEkcyDZgy7YqA==
 string|size_mb|JTEkcyDZhS7YqA==
 string|sleep_average|2KfZhNmF2LnYr9mEICUxJHMg2LPYp9i52Kk=
 string|sleep|2KfZhNmG2YjZhQ==
+string|some_days|JTEkcyDYo9mK2KfZhQ==
 string|source_focus|2YXZhiDYs9in2LnYp9iqINin2YTYqtix2YPZitiy
 string|source_habit|2YXZhiDYudin2K/YqQ==
 string|source_learning|2YXZhiDYp9mE2KrYudmE2YU=
@@ -528,6 +545,7 @@ string|transfer|2KrYrdmI2YrZhA==
 string|trend|2KfZhNi12LHZgSDYudio2LEg2KfZhNmI2YLYqg==
 string|trip_budget|2KfZhNmF2YrYstin2YbZitip
 string|trip_day|2KfZhNmK2YjZhSAlMSRzINmF2YYgJTIkcw==
+string|two_days|2YrZiNmF2YrZhg==
 string|type_boolean|2KrZhdiqIC8g2YTYpw==
 string|type_duration|2YXYr9ip
 string|type_quantity|2YPZhdmK2Kk=
