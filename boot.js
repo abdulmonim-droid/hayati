@@ -1,4 +1,7 @@
 // يمسح البيانات إذا المستخدم فصل اللابتوب، وبعدها يحمّل التطبيق، ويشغّل عامل العمل بدون إنترنت.
+// المتصفح يعرض التثبيت مرة وحدة وبوقت ما نعرفه، فنحفظه لحد ما المستخدم يضغط الزر.
+addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); globalThis.hayatiInstall = e; dispatchEvent(new Event("hayati-install")); });
+addEventListener("appinstalled", () => { globalThis.hayatiInstall = null; dispatchEvent(new Event("hayati-install")); });
 (async () => {
   const say = (text) => { const e = document.getElementById("loading-text"); if (e) e.textContent = text; };
   if (!navigator.storage?.getDirectory || typeof WebAssembly !== "object") {
